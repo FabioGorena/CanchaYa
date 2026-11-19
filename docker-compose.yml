@@ -1,0 +1,18 @@
+# Levanta PostgreSQL y carga automaticamente el esquema y los datos de prueba.
+#   docker compose up -d
+services:
+  db:
+    image: postgres:16
+    container_name: canchaya-db
+    environment:
+      POSTGRES_DB: canchaya
+      POSTGRES_USER: postgres
+      POSTGRES_PASSWORD: postgres
+    ports:
+      - "5432:5432"
+    volumes:
+      - ./database:/docker-entrypoint-initdb.d:ro
+      - canchaya-data:/var/lib/postgresql/data
+
+volumes:
+  canchaya-data:

@@ -1,0 +1,37 @@
+# .NET
+bin/
+obj/
+.vs/
+*.user
+backend/CanchaYa.Api/appsettings.Development.json
+
+# Flutter / Android / iOS
+.dart_tool/
+build/
+.flutter-plugins-dependencies
+mobile/android/local.properties
+mobile/android/.kotlin/
+mobile/android/.gradle/
+mobile/ios/Flutter/ephemeral/
+mobile/windows/flutter/ephemeral/
+*.iml
+.idea/
+
+# Node / React
+node_modules/
+web/dist/
+
+# Archivos generados o pesados (la app web compilada y el APK van en Releases)
+backend/CanchaYa.Api/wwwroot/app/
+backend/CanchaYa.Api/wwwroot/descargas/
+backend/CanchaYa.Api/wwwroot/subidas/*
+!backend/CanchaYa.Api/wwwroot/subidas/qr-demo.png
+!backend/CanchaYa.Api/wwwroot/subidas/comprobante-demo.png
+*.apk
+
+# Registros y archivos locales
+*.log
+LINK_CELULAR.txt
+qa/
+database/qa/
+LIMPIAR_PRUEBAS_QA.bat
