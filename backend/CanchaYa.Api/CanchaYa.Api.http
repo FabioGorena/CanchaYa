@@ -1,0 +1,22 @@
+### Pruebas rapidas desde Visual Studio (o la extension REST Client de VS Code)
+@api = http://localhost:5159
+
+### Login como administrador de prueba
+# @name login
+POST {{api}}/api/auth/login
+Content-Type: application/json
+
+{ "email": "admin@canchaya.bo", "password": "CanchaYa123" }
+
+### Mis complejos (usa el token del login)
+GET {{api}}/api/admin/complejos/mios
+Authorization: Bearer {{login.response.body.$.token}}
+
+### Complejos para el mapa, ordenados por distancia
+GET {{api}}/api/complejos?lat=-17.39&lng=-66.15&radioKm=10
+
+### Detalle con plano y canchas
+GET {{api}}/api/complejos/1
+
+### Deportes
+GET {{api}}/api/deportes
