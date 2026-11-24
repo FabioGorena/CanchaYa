@@ -1,0 +1,32 @@
+name: canchaya
+description: "CanchaYa - reserva de canchas deportivas (Android, iOS y web desde un solo código)."
+publish_to: 'none'
+version: 0.1.0+1
+
+environment:
+  sdk: ^3.8.0
+
+dependencies:
+  flutter:
+    sdk: flutter
+  flutter_map: ^8.3.2
+  geolocator: ^14.1.2
+  google_fonts: ^9.0.0
+  http: ^1.6.0
+  image_picker: ^1.2.4
+  latlong2: ^0.10.1
+  mobile_scanner: ^7.5.0
+  qr_flutter: ^4.1.0
+  shared_preferences: ^2.5.6
+  signalr_netcore: ^1.4.4
+  url_launcher: ^6.3.3
+
+dev_dependencies:
+  flutter_test:
+    sdk: flutter
+  flutter_lints: ^6.0.0
+
+flutter:
+  uses-material-design: true
+  assets:
+    - assets/fotos/
