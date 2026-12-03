@@ -10,7 +10,7 @@ Proyecto final de **Web III**, Universidad del Valle. Docente: Cristhian Montañ
 | Santiago Bohorquez | API ASP.NET Core y base de datos PostgreSQL |
 | Hugo Nava | Panel web React, scripts de despliegue y documentación |
 
-Tablero de tareas: Trello (ver enlace en la descripción del repositorio).
+Tablero de tareas en Trello: https://trello.com/b/Fwe1lGyT/canchaya-proyecto-final-web-iii
 
 API REST propia en **ASP.NET Core (.NET 10)** + **PostgreSQL**. Sin Node.js ni Express.
 
